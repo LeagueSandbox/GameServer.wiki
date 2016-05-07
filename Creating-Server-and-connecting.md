@@ -20,15 +20,10 @@ Now we can start. First we need to do changes to some archives:
 
 At this moment we need to compile the server, so open the `GameServer.sln` (This archive is in the .zip downloaded) with Microsoft Visual Studio. Then click in Build > Rebuild Solution and wait (It takes a couple of minutes). When the compile finish just press F5 in the program and the cmd of the server will open. 
 
-We openen the server sucefussuly
+We openen the server sucefussuly!
 
-##Connecting to the server
+Now you can go to the next step in which we explain how to connect to the server. [Click here to go](https://github.com/LeagueSandbox/GameServer/wiki/Connecting-to-the-server)
 
-Open your LoL 4.20 folder and create `StartGame.txt`, then open it and paste this code:
-
-`@start "" "RADS/solutions/lol_game_client_sln/releases/0.0.1.68/deploy/League of Legends.exe" "8394" "LoLLauncher.exe" "" "127.0.0.1 5119 17BLOhi6KZsTtldTsizvHg== 1"`
-
-Save the archive and change his name to `StartGame.bat`. Now execute it and if your server is open it will connect you into the game
 
 
 
