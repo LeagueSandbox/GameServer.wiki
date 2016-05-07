@@ -2,4 +2,19 @@
 
 Welcome to the GameServer wiki! Follow this steps to start using the sandbox.
 
+##Creating the server
+
+For start using the server you have to compile it. In order to do that first download and install this apps.
+* Install Microsoft Visual Studio 2015 (Community Edition is fine)
+* Install DotNet 4.6.1 Framework
+* Install NuGet package installer (https://visualstudiogallery.msdn.microsoft.com/5d345edc-2e2d-4a9c-b73b-d53956dc458d)
+* Install StyleCop (https://stylecop.codeplex.com/)
+* Install Editor Guidelines (https://visualstudiogallery.msdn.microsoft.com/da227a0b-0e31-4a11-8f6b-3a149cf2e459)
+* Download the 4.20 version of League client (https://mega.nz/#!pFRVxBJQ!AMbsJnS9kqhvQ-tfP8QxoBikbrjlGQ4MdzNYGo0fIKM)
+* Download the repository in .zip
+
+Now we can start. Open the GameServer.sln with Visual Studio
+* Change the name of `GameServer/Settings/Settings.json.template` to `GameServer/Settings/Settings.json`
+* Change the name of `GameServer/Settings/GameInfo.json.template` to `GameServer/Settings/GameInfo.json`
+
 
