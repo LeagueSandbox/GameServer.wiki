@@ -18,7 +18,7 @@ Now we can start. First we need to do changes to some archives:
 * Change the name of `GameServer/Settings/GameInfo.json.template` to `GameServer/Settings/GameInfo.json`
 * Open the file called now Settings.json and there you must write your LOL 4.20 directory. Its better if you save the LoL 4.20 in the C: path,so you only have to write `"C:/LOL/RADS/projects/lol_game_client"`
 
-At this moment we need to compile the server, so open the `GameServer.sln` with Microsoft Visual Studio. Then click in Build > Rebuild Solution and wait (It takes a couple of minutes). When the compile finish just press F5 in the program and the cmd of the server will open. 
+At this moment we need to compile the server, so open the `GameServer.sln` (This archive is in the .zip downloaded) with Microsoft Visual Studio. Then click in Build > Rebuild Solution and wait (It takes a couple of minutes). When the compile finish just press F5 in the program and the cmd of the server will open. 
 
 ##Connecting to the server
 
