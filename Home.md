@@ -13,8 +13,11 @@ For start using the server you have to compile it. In order to do that first dow
 * Download the 4.20 version of League client (https://mega.nz/#!pFRVxBJQ!AMbsJnS9kqhvQ-tfP8QxoBikbrjlGQ4MdzNYGo0fIKM)
 * Download the repository in .zip
 
-Now we can start. Open the GameServer.sln with Visual Studio
+Now we can start. First we need to do changes to some archives:
 * Change the name of `GameServer/Settings/Settings.json.template` to `GameServer/Settings/Settings.json`
 * Change the name of `GameServer/Settings/GameInfo.json.template` to `GameServer/Settings/GameInfo.json`
+* Open the file called now Settings.json and there you must write your LOL 4.20 directory
+
+
 
 
