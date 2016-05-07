@@ -20,6 +20,8 @@ Now we can start. First we need to do changes to some archives:
 
 At this moment we need to compile the server, so open the `GameServer.sln` (This archive is in the .zip downloaded) with Microsoft Visual Studio. Then click in Build > Rebuild Solution and wait (It takes a couple of minutes). When the compile finish just press F5 in the program and the cmd of the server will open. 
 
+We openen the server sucefussuly
+
 ##Connecting to the server
 
 Open your LoL 4.20 folder and create `StartGame.txt`, then open it and paste this code:
