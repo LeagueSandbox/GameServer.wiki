@@ -4,6 +4,7 @@ Welcome to the Game Server wiki!
 
 Here you can learn how to use the server and all the things related with it.
 
-##Index
+##Index of the Wiki
 
-[How to install the server](https://github.com/LeagueSandbox/GameServer/wiki/Creating-Server-and-connecting)
+[1. How to install the server](https://github.com/LeagueSandbox/GameServer/wiki/1.-Creating-the-server)
+[2. Connecting to the server](https://github.com/LeagueSandbox/GameServer/wiki/2.-Connecting-to-the-server)
