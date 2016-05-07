@@ -2,8 +2,8 @@
 Here you will learn how to connect to the server
 
 ##Requirements
-* The Game Server compiled and running
-* League of Legends 4.20 (https://mega.nz/#!pFRVxBJQ!AMbsJnS9kqhvQ-tfP8QxoBikbrjlGQ4MdzNYGo0fIKM)
+* The Game Server compiled and running. [Click here to learn how to create it](https://github.com/LeagueSandbox/GameServer/wiki/Creating-Server-and-connecting/)
+* League of Legends 4.20. [Click here if you didnt download it yet](https://mega.nz/#!pFRVxBJQ!AMbsJnS9kqhvQ-tfP8QxoBikbrjlGQ4MdzNYGo0fIKM)
 
 ##Instructions
 
