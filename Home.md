@@ -20,5 +20,11 @@ Now we can start. First we need to do changes to some archives:
 
 At this moment we need to compile the server, so open the `GameServer.sln` with Microsoft Visual Studio. Then click in Build > Rebuild Solution and wait (It takes a couple of minutes). When the compile finish just press F5 in the program and the cmd of the server will open. 
 
+##Connecting to the server
+
+Open your LoL 4.20 folder and create `StartGame.txt`, then open it and paste this code:
+`@start "" "RADS/solutions/lol_game_client_sln/releases/0.0.1.68/deploy/League of Legends.exe" "8394" "LoLLauncher.exe" "" "127.0.0.1 5119 17BLOhi6KZsTtldTsizvHg== 1"`
+Save the archive and change his name to `StartGame.bat`. Now execute it and if you have opened your server it will connect you into the game
+
 
 
