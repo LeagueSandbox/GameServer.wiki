@@ -16,7 +16,7 @@ For start using the server you have to compile it. In order to do that first dow
 Now we can start. First we need to do changes to some archives:
 * Change the name of `GameServer/Settings/Settings.json.template` to `GameServer/Settings/Settings.json`
 * Change the name of `GameServer/Settings/GameInfo.json.template` to `GameServer/Settings/GameInfo.json`
-* Open the file called now Settings.json and there you must write your LOL 4.20 directory
+* Open the file called now Settings.json and there you must write your LOL 4.20 directory. Its better if you save the LoL 4.20 in the C: path,so you only have to write `"C:/LOL/RADS/projects/lol_game_client"`
 
 
 
