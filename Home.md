@@ -8,6 +8,7 @@ This project is only (by the moment) for developers who wanna continue the devel
 
 ##Index of the Wiki
 
+###First steps
 [1. How to install the server](https://github.com/LeagueSandbox/GameServer/wiki/1.-Creating-the-server)
 
 [2. Connecting to the server](https://github.com/LeagueSandbox/GameServer/wiki/2.-Connecting-to-the-server)
