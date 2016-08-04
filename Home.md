@@ -10,6 +10,8 @@ This project is only (by the moment) for developers who wanna continue the devel
 
 ###Player/Normal user Zone
 
+[0.0. Easy Install of the Server](https://github.com/LeagueSandbox/GameServer/wiki/0.0.-Easy-setup)
+
 ###Developer Zone
 [1. How to install the server](https://github.com/LeagueSandbox/GameServer/wiki/1.-Creating-the-server)
 
