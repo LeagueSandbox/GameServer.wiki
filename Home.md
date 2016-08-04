@@ -8,13 +8,13 @@ This project is only (by the moment) for developers who wanna continue the devel
 
 ##Index of the Wiki
 
-###First steps
+###Player/Normal user Zone
+
+###Developer Zone
 [1. How to install the server](https://github.com/LeagueSandbox/GameServer/wiki/1.-Creating-the-server)
 
 [2. Connecting to the server](https://github.com/LeagueSandbox/GameServer/wiki/2.-Connecting-to-the-server)
 
 [3. Common errors installing](https://github.com/LeagueSandbox/GameServer/wiki/3.-Common-errors-installing)
-
-###Coding and helping the project
 
 [4. Start development. Help Us](https://github.com/LeagueSandbox/GameServer/wiki/4.-Start-development.-Help-Us)
