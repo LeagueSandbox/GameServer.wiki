@@ -13,7 +13,7 @@ This project is only (by the moment) for developers who wanna continue the devel
 [0.0. Easy Install of the Server](https://github.com/LeagueSandbox/GameServer/wiki/0.0.-Easy-setup)
 
 ###Developer Zone
-[1. How to install the server](https://github.com/LeagueSandbox/GameServer/wiki/1.-Creating-the-server)
+[1. How to install the server](https://github.com/LeagueSandbox/GameServer/wiki/1.-Creating-the-server)(Server Installation for Developers)  
 
 [2. Connecting to the server](https://github.com/LeagueSandbox/GameServer/wiki/2.-Connecting-to-the-server)
 
