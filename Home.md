@@ -4,8 +4,6 @@ Welcome to the Game Server wiki!
 
 Here you can learn how to use the server and all the things related with it.
 
-This project is only (by the moment) for developers who wanna continue the development and help. If you are a player who just wanna show this to your friends do not install this (its very very incomplete)
-
 ##Index of the Wiki
 
 ###Player/Normal User Zone
