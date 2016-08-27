@@ -18,3 +18,5 @@ Here you can learn how to use the server and all the things related with it.
 [3. Common errors installing](https://github.com/LeagueSandbox/GameServer/wiki/3.-Common-errors-installing)
 
 [4. Start development. Help Us](https://github.com/LeagueSandbox/GameServer/wiki/4.-Start-development.-Help-Us)
+
+[5. Server Opcodes (Packets)](https://github.com/LeagueSandbox/GameServer/wiki/5.-Opcodes)
