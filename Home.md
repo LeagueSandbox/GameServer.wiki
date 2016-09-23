@@ -1,13 +1,10 @@
-#GAME SERVER WIKI
+#GameServer wiki
 
-Welcome to the Game Server wiki!
-
-Here you can learn how to use the server and all the things related with it.
+Welcome to the GameServer wiki!
 
 ##Index of the Wiki
 
-###Developer Zone (Only for Developers)
-[1. How to install the server](https://github.com/LeagueSandbox/GameServer/wiki/1.-Creating-the-server) (Server Installation for Developers)  
+[1. How to install the server](https://github.com/LeagueSandbox/GameServer/wiki/1.-Creating-the-server)
 
 [2. Connecting to the server](https://github.com/LeagueSandbox/GameServer/wiki/2.-Connecting-to-the-server)
 
