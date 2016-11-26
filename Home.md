@@ -11,3 +11,5 @@ Welcome to the GameServer wiki!
 [3. Common errors installing](https://github.com/LeagueSandbox/GameServer/wiki/3.-Common-errors-installing)
 
 [4. Start development. Help Us](https://github.com/LeagueSandbox/GameServer/wiki/4.-Start-development.-Help-Us)
+
+[5. Custom Content](https://github.com/LeagueSandbox/GameServer/wiki/5.-Custom-Content)
