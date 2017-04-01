@@ -1,8 +1,8 @@
-#GameServer wiki
+# GameServer wiki
 
 Welcome to the GameServer wiki!
 
-##Index of the Wiki
+## Index of the Wiki
 
 [1. Compiling the server](https://github.com/LeagueSandbox/GameServer/wiki/1.-Compiling-the-server)
 
