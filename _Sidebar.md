@@ -1,6 +1,6 @@
 [Home](https://github.com/LeagueSandbox/GameServer/wiki)
 
-[Installing the Server](https://github.com/LeagueSandbox/GameServer/wiki/1.-Compiling-the-server)
+[Setting up the Server](https://github.com/LeagueSandbox/GameServer/wiki/1.-Setting-up-the-server)
 
 [How to use the GameServer](https://github.com/LeagueSandbox/GameServer/wiki/2.-Connecting-to-the-server)
 
