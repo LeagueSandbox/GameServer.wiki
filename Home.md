@@ -4,7 +4,7 @@ Welcome to the GameServer wiki!
 
 ## Index of the Wiki
 
-[1. Compiling the server](https://github.com/LeagueSandbox/GameServer/wiki/1.-Compiling-the-server)
+[1. Setting up the server](https://github.com/LeagueSandbox/GameServer/wiki/1.-Setting-up-the-server)
 
 [2. Connecting to the server](https://github.com/LeagueSandbox/GameServer/wiki/2.-Connecting-to-the-server)
 
