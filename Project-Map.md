@@ -8,6 +8,6 @@ All enums/interfaces that used to describe what GameServer should implement with
 * GameServerLib
 
 The implementation of all the interfaces and systems. This contains all the logic of the server, and properly implement the interfaces.
-
 * GameServerConsole
+
 Used to run the project, including all the run settings. Has some GUI to show the log of the server.
