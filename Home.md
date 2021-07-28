@@ -2,6 +2,8 @@
 
 Welcome to the GameServer wiki!
 
+For FAQ, see [FAQ](https://github.com/LeagueSandbox/GameServer/wiki/FAQ)
+
 ## Index of the Wiki
 
 [1. Setting up the server](https://github.com/LeagueSandbox/GameServer/wiki/1.-Setting-up-the-server)
