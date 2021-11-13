@@ -10,7 +10,7 @@ For FAQ, see [FAQ](https://github.com/LeagueSandbox/GameServer/wiki/FAQ)
 
 [2. Connecting to the server](https://github.com/LeagueSandbox/GameServer/wiki/2.-Connecting-to-the-server)
 
-[3. Common errors installing](https://github.com/LeagueSandbox/GameServer/wiki/3.-Common-errors-installing)
+[3. Common Install Errors & Solutions](https://github.com/LeagueSandbox/GameServer/wiki/3.-Common-Install-Errors-&-Solutions)
 
 [4. Start development. Help Us](https://github.com/LeagueSandbox/GameServer/wiki/4.-Start-development.-Help-Us)
 
