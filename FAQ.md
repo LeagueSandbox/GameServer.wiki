@@ -2,3 +2,11 @@
  A: Choose GameServerConsole as the startup project in Visual Studio.
 ***
 
+### Q: Minions don't spawn.
+ A: Type '!spawnstate 1' in the game. For permanent solution the settings files need to be edited.
+***
+
+### Q: I changed the settings but nothing changed in the game.
+ A: Be sure that you edited the settings file in the 'bin' folder (where the exe file is).
+***
+
